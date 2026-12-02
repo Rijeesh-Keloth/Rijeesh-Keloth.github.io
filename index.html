@@ -114,6 +114,12 @@ section.alt{background:var(--soft);border-top:1px solid var(--line);border-botto
 .panel .loc{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .panel h3{font-size:22px;margin:6px 0 10px}
 .panel p{font-size:16px}
+.research .panel{display:flex;flex-direction:column}
+.research .panel p{margin-bottom:20px}
+.panel .site{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600;text-decoration:none}
+.panel .site svg{width:13px;height:13px;flex:none;transition:transform .15s}
+.panel .site:hover span{text-decoration:underline}
+.panel .site:hover svg{transform:translate(2px,-2px)}
 .bridge{margin-top:18px;background:var(--navy);color:#dbe5f0;border-radius:var(--radius);padding:30px 32px;display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start}
 .bridge h3{color:#fff;font-size:21px}
 .bridge p{font-size:16.5px}
@@ -256,10 +262,10 @@ footer a{color:#c9d6e4}
       <p>Experimental work on four detector programmes, from hardware to data.</p>
     </div>
     <div class="research">
-      <div class="panel"><span class="loc">LNGS, Italy</span><h3>DarkSide-20k</h3><p>Design, development and optimisation of the wire-grid system for a liquid-argon TPC dark-matter search: hardware design, simulation and qualification testing.</p></div>
-      <div class="panel"><span class="loc">BR2 reactor, Belgium</span><h3>SoLid</h3><p>Machine-learning particle identification for heavy neutral lepton sensitivity. Data Quality &amp; Operations convener, then Data Manager.</p></div>
-      <div class="panel"><span class="loc">Fermilab, USA</span><h3>NOvA</h3><p>Short-baseline tau-neutrino appearance search in the Near Detector, the subject of the Ph.D. thesis; data production and detector operations.</p></div>
-      <div class="panel"><span class="loc">CERN</span><h3>ProtoDUNE</h3><p>Collaboration on detector design, calibration and large-scale instrumentation for liquid-argon TPCs.</p></div>
+      <div class="panel"><span class="loc">LNGS, Italy</span><h3>DarkSide-20k</h3><p>Design, development and optimisation of the wire-grid system for a liquid-argon TPC dark-matter search: hardware design, simulation and qualification testing.</p><a class="site" href="https://www.lngs.infn.it/en/darkside/"><span>DarkSide experiment at LNGS</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><span class="loc">BR2 reactor, Belgium</span><h3>SoLid</h3><p>Machine-learning particle identification for heavy neutral lepton sensitivity. Data Quality &amp; Operations convener, then Data Manager.</p><a class="site" href="https://solid-experiment.org/"><span>SoLid experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><span class="loc">Fermilab, USA</span><h3>NOvA</h3><p>Short-baseline tau-neutrino appearance search in the Near Detector, the subject of the Ph.D. thesis; data production and detector operations.</p><a class="site" href="https://novaexperiment.fnal.gov/"><span>NOvA experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><span class="loc">CERN</span><h3>ProtoDUNE</h3><p>Collaboration on detector design, calibration and large-scale instrumentation for liquid-argon TPCs.</p><a class="site" href="https://lbnf-dune.fnal.gov/"><span>DUNE experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     </div>
     <div class="bridge">
       <h3>Hardware and software together</h3>
