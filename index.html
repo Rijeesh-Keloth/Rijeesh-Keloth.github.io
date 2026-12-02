@@ -91,6 +91,10 @@ section.alt{background:var(--soft);border-top:1px solid var(--line);border-botto
 .product .go{margin-top:auto;padding-top:8px;font-size:14px;font-weight:600;color:var(--blue)}
 .product .go::after{content:" \2192";transition:margin .2s}
 .product:hover .go::after{margin-left:4px}
+.product::before{z-index:1}
+.product .shot{position:relative;display:block;margin:-24px -24px 0;border-bottom:1px solid var(--line);border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;overflow:hidden;background:var(--tint)}
+.product .shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.product .shot .tag{position:absolute;left:10px;bottom:8px;font-size:11.5px;font-weight:500;line-height:1;color:var(--text);background:rgba(255,255,255,.9);padding:5px 9px;border-radius:999px}
 
 /* timeline */
 .timeline{list-style:none;padding:0;position:relative;max-width:860px}
@@ -120,6 +124,12 @@ section.alt{background:var(--soft);border-top:1px solid var(--line);border-botto
 .panel .site svg{width:13px;height:13px;flex:none;transition:transform .15s}
 .panel .site:hover span{text-decoration:underline}
 .panel .site:hover svg{transform:translate(2px,-2px)}
+.media{margin:-28px -28px 18px;border-bottom:1px solid var(--line)}
+.media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;background:var(--soft)}
+.media figcaption{padding:8px 28px 9px;font-size:12.5px;line-height:1.45;color:var(--muted)}
+.media figcaption a{color:inherit}
+.media figcaption a:hover{color:var(--blue)}
+@media (min-width:821px){.media figcaption{min-height:calc(2.9em + 17px)}}
 .bridge{margin-top:18px;background:var(--navy);color:#dbe5f0;border-radius:var(--radius);padding:30px 32px;display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start}
 .bridge h3{color:#fff;font-size:21px}
 .bridge p{font-size:16.5px}
@@ -224,10 +234,10 @@ footer a{color:#c9d6e4}
       <p>In 2026 I left Virginia Tech and moved to Hyderabad to found KELZIX Technologies Private Limited, incorporated on 29 July 2026. The company is recognised as a startup by DPIIT. KELZIX began as weekend prototypes on a home workbench in the US and is now engineered and made in India.</p>
     </div>
     <div class="products">
-      <a class="product" href="https://regbook.kelzix.com"><h3>RegBook</h3><p>A digital temperature logbook. Staff enter fridge and cold-room readings on a phone.</p><span class="go">regbook.kelzix.com</span></a>
-      <a class="product" href="https://kelzix.com"><h3>Cold Monitor</h3><p>Sensors record a cold room and alert the team when a reading leaves its range.</p><span class="go">kelzix.com</span></a>
-      <a class="product" href="https://orderslip.kelzix.com"><h3>OrderSlip</h3><p>Order slips for shop counters. A slip is not a bill.</p><span class="go">orderslip.kelzix.com</span></a>
-      <a class="product" href="https://radio.kelzix.com"><h3>KELZIX Radio</h3><p>Internet radio with a dial, in your browser. Free to listen.</p><span class="go">radio.kelzix.com</span></a>
+      <a class="product" href="https://regbook.kelzix.com"><span class="shot"><img src="img/prod-regbook.webp" width="800" height="500" loading="lazy" decoding="async" alt="RegBook reading-entry form for a fridge, with a sample reading"></span><h3>RegBook</h3><p>A digital temperature logbook. Staff enter fridge and cold-room readings on a phone.</p><span class="go">regbook.kelzix.com</span></a>
+      <a class="product" href="https://kelzix.com"><span class="shot"><img src="img/prod-coldmonitor.webp" width="800" height="500" loading="lazy" decoding="async" alt="Cold Monitor dashboard for one cold room with two sensor nodes, showing simulated readings"><span class="tag">Demo, simulated readings</span></span><h3>Cold Monitor</h3><p>Sensors record a cold room and alert the team when a reading leaves its range.</p><span class="go">kelzix.com</span></a>
+      <a class="product" href="https://orderslip.kelzix.com"><span class="shot"><img src="img/prod-orderslip.webp" width="800" height="500" loading="lazy" decoding="async" alt="An order slip in OrderSlip on a phone screen"></span><h3>OrderSlip</h3><p>Order slips for shop counters. A slip is not a bill.</p><span class="go">orderslip.kelzix.com</span></a>
+      <a class="product" href="https://radio.kelzix.com"><span class="shot"><img src="img/prod-radio.webp" width="800" height="500" loading="lazy" decoding="async" alt="KELZIX Radio in a web browser, with its tuning dial and station display"></span><h3>KELZIX Radio</h3><p>Internet radio with a dial, in your browser. Free to listen.</p><span class="go">radio.kelzix.com</span></a>
     </div>
   </div>
 </section>
@@ -262,10 +272,10 @@ footer a{color:#c9d6e4}
       <p>Experimental work on four detector programmes, from hardware to data.</p>
     </div>
     <div class="research">
-      <div class="panel"><span class="loc">LNGS, Italy</span><h3>DarkSide-20k</h3><p>Design, development and optimisation of the wire-grid system for a liquid-argon TPC dark-matter search: hardware design, simulation and qualification testing.</p><a class="site" href="https://www.lngs.infn.it/en/darkside/"><span>DarkSide experiment at LNGS</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-      <div class="panel"><span class="loc">BR2 reactor, Belgium</span><h3>SoLid</h3><p>Machine-learning particle identification for heavy neutral lepton sensitivity. Data Quality &amp; Operations convener, then Data Manager.</p><a class="site" href="https://solid-experiment.org/"><span>SoLid experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-      <div class="panel"><span class="loc">Fermilab, USA</span><h3>NOvA</h3><p>Short-baseline tau-neutrino appearance search in the Near Detector, the subject of the Ph.D. thesis; data production and detector operations.</p><a class="site" href="https://novaexperiment.fnal.gov/"><span>NOvA experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-      <div class="panel"><span class="loc">CERN</span><h3>ProtoDUNE</h3><p>Collaboration on detector design, calibration and large-scale instrumentation for liquid-argon TPCs.</p><a class="site" href="https://lbnf-dune.fnal.gov/"><span>DUNE experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><figure class="media"><img src="img/exp-darkside20k.webp" width="956" height="598" loading="lazy" decoding="async" alt="The completed outer structure of the DarkSide-20k argon cryostat in Hall C at LNGS"><figcaption>Image: A. Zani, DarkSide-20k collaboration, <a href="https://doi.org/10.1088/1748-0221/19/03/C03058">JINST 19 (2024) C03058</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</figcaption></figure><span class="loc">LNGS, Italy</span><h3>DarkSide-20k</h3><p>Design, development and optimisation of the wire-grid system for a liquid-argon TPC dark-matter search: hardware design, simulation and qualification testing.</p><a class="site" href="https://www.lngs.infn.it/en/darkside/"><span>DarkSide experiment at LNGS</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><figure class="media"><img src="img/exp-solid.webp" width="858" height="536" loading="lazy" decoding="async" alt="The SoLid detector in its container, before the last detection module was installed"><figcaption>Image: SoLid collaboration, <a href="https://doi.org/10.1088/1748-0221/16/02/P02025">JINST 16 (2021) P02025</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</figcaption></figure><span class="loc">BR2 reactor, Belgium</span><h3>SoLid</h3><p>Machine-learning particle identification for heavy neutral lepton sensitivity. Data Quality &amp; Operations convener, then Data Manager.</p><a class="site" href="https://solid-experiment.org/"><span>SoLid experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><figure class="media"><img src="img/exp-nova.webp" width="1000" height="625" loading="lazy" decoding="async" alt="The NOvA Near Detector at Fermilab"><figcaption>Photo: Reidar Hahn, Fermilab, public domain, via <a href="https://commons.wikimedia.org/wiki/File:NOvA_Near_Detector.jpg">Wikimedia Commons</a>, cropped.</figcaption></figure><span class="loc">Fermilab, USA</span><h3>NOvA</h3><p>Short-baseline tau-neutrino appearance search in the Near Detector, the subject of the Ph.D. thesis; data production and detector operations.</p><a class="site" href="https://novaexperiment.fnal.gov/"><span>NOvA experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      <div class="panel"><figure class="media"><img src="img/exp-protodune.webp" width="1000" height="625" loading="lazy" decoding="async" alt="Inside a ProtoDUNE detector chamber at CERN"><figcaption>Photo: Mark Benecke, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:CERN_Geneva,_Neutrino_detections_chamber_at_protoDUNE_experiment,_seen_from_inside,_Dec_2023_(Mark_Benecke).jpg">Wikimedia Commons</a>, cropped.</figcaption></figure><span class="loc">CERN</span><h3>ProtoDUNE</h3><p>Collaboration on detector design, calibration and large-scale instrumentation for liquid-argon TPCs.</p><a class="site" href="https://lbnf-dune.fnal.gov/"><span>DUNE experiment website</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5h7v7M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     </div>
     <div class="bridge">
       <h3>Hardware and software together</h3>
