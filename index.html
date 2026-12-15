@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Rijeesh Keloth · Founder &amp; Director, KELZIX Technologies</title>
-<meta name="description" content="Dr. Rijeesh Keloth, experimental particle physicist and Founder &amp; Director of KELZIX Technologies Private Limited, Hyderabad.">
+<title>Dr. Rijeesh Keloth · Founder &amp; Chairman, KELZIX Technologies</title>
+<meta name="description" content="Dr. Rijeesh Keloth, experimental particle physicist and Founder &amp; Chairman of KELZIX Technologies Private Limited, Hyderabad.">
 <link rel="canonical" href="https://founder.kelzix.com/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Dr. Rijeesh Keloth">
-<meta property="og:description" content="Experimental particle physicist. Founder &amp; Director, KELZIX Technologies Private Limited, Hyderabad.">
+<meta property="og:description" content="Experimental particle physicist. Founder &amp; Chairman, KELZIX Technologies Private Limited, Hyderabad.">
 <meta property="og:url" content="https://founder.kelzix.com/">
 <meta property="og:image" content="https://founder.kelzix.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -17,7 +17,7 @@
 <link rel="preload" href="fonts/instrument-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Rijeesh Keloth","honorificPrefix":"Dr.","jobTitle":"Founder & Director","url":"https://founder.kelzix.com/","image":"https://founder.kelzix.com/img/og.jpg","email":"mailto:rijeesh@kelzix.com","worksFor":{"@type":"Organization","name":"KELZIX Technologies Private Limited","url":"https://kelzix.com"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cochin University of Science and Technology"}],"sameAs":["https://www.linkedin.com/in/dr-rijeesh-keloth-63b03072/","https://scholar.google.com/citations?user=1ZKzwYgAAAAJ"]}
+{"@context":"https://schema.org","@type":"Person","name":"Rijeesh Keloth","honorificPrefix":"Dr.","jobTitle":"Founder & Chairman","url":"https://founder.kelzix.com/","image":"https://founder.kelzix.com/img/og.jpg","email":"mailto:rijeesh@kelzix.com","worksFor":{"@type":"Organization","name":"KELZIX Technologies Private Limited","url":"https://kelzix.com"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cochin University of Science and Technology"}],"sameAs":["https://www.linkedin.com/in/dr-rijeesh-keloth-63b03072/","https://scholar.google.com/citations?user=1ZKzwYgAAAAJ"]}
 </script>
 <style>
 @font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 500;font-display:swap;src:url(fonts/instrument-sans-regular.woff2) format("woff2")}
@@ -64,8 +64,9 @@ nav a.cta:hover{background:var(--navy);color:#fff}
 .btn.ghost{border:1.5px solid #cbd5e1;color:var(--ink);background:#fff}
 .btn.ghost:hover{border-color:var(--blue);color:var(--blue)}
 .photo{position:relative;justify-self:center;width:100%;max-width:340px}
-.photo::before{content:"";position:absolute;inset:8% -6% -4% 6%;background:var(--tint);border-radius:50%;z-index:0}
-.photo img{position:relative;z-index:1;width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(19,42,70,.18))}
+/* 16 Dec 2026: the portrait is a full photograph (cream background, blueprint motif, same as the KELZIX ads),
+   so it sits as a rounded rectangle instead of a cut-out over a tinted circle */
+.photo img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 18px 40px rgba(19,42,70,.16)}
 
 /* facts strip */
 .facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-top:56px;grid-column:1/-1}
@@ -172,6 +173,8 @@ footer a{color:#c9d6e4}
   .hero{padding:40px 0 48px}
   .hero .wrap{grid-template-columns:1fr;gap:28px}
   .photo{max-width:240px;order:-1;justify-self:start}
+  /* phone: the photo sits above the text, so it is mirrored to face down into the page; desktop keeps the original */
+  .photo img{transform:scaleX(-1)}
   .research,.outreach,.record{grid-template-columns:1fr}
   .bridge{grid-template-columns:1fr;gap:10px}
   .edu{grid-template-columns:1fr}
@@ -206,7 +209,7 @@ footer a{color:#c9d6e4}
     <div>
       <span class="eyebrow">Hyderabad, India</span>
       <h1>Dr. Rijeesh Keloth</h1>
-      <p class="role">Founder &amp; Director, KELZIX Technologies Private Limited, Hyderabad.</p>
+      <p class="role">Founder &amp; Chairman, KELZIX Technologies Private Limited, Hyderabad.</p>
       <p class="past">Experimental particle physicist. Previously at Virginia Tech, IIHE&ndash;VUB Brussels, IIT Hyderabad and Fermilab.</p>
       <p class="lede">I spent my research career building and running particle detectors. KELZIX began as weekend prototypes on my home workbench in the US; it now makes temperature records for cold rooms and tools for shop counters, from Hyderabad.</p>
       <div class="btns">
@@ -215,7 +218,7 @@ footer a{color:#c9d6e4}
       </div>
     </div>
     <div class="photo">
-      <img src="img/rijeesh-keloth.webp" width="640" height="800" alt="Portrait of Dr. Rijeesh Keloth">
+      <img src="img/rijeesh-keloth.webp?v=4" width="640" height="800" alt="Portrait of Dr. Rijeesh Keloth">
     </div>
     <div class="facts">
       <div class="fact"><b>Ph.D., Experimental Neutrino Physics</b><span>Cochin University of Science and Technology</span></div>
@@ -249,7 +252,7 @@ footer a{color:#c9d6e4}
       <h2>Career</h2>
     </div>
     <ol class="timeline">
-      <li class="now"><div class="when">2026 &ndash; now</div><h3>KELZIX Technologies Private Limited <small>Hyderabad</small></h3><p>Founder &amp; Director</p></li>
+      <li class="now"><div class="when">2026 &ndash; now</div><h3>KELZIX Technologies Private Limited <small>Hyderabad</small></h3><p>Founder &amp; Chairman</p></li>
       <li><div class="when">Until 2026</div><h3>Virginia Tech <small>Department of Physics, USA</small></h3><p>Research Scientist &middot; DarkSide-20k</p></li>
       <li><div class="when">From Oct 2020</div><h3>IIHE / Vrije Universiteit Brussel <small>Belgium</small></h3><p>Post-doctoral Research Associate &middot; SoLid</p></li>
       <li><div class="when">2019 &ndash; 2020</div><h3>IIT Hyderabad</h3><p>Post-doctoral Research Associate &middot; NOvA</p></li>
